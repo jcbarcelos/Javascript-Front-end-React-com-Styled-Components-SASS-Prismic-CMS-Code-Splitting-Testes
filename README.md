@@ -1,19 +1,21 @@
-### Aplicações front-end com React e Next.js, incluindo tecnologias como:
+# React e Next.js 
+## Aplicações front-end com React e Next.js, incluindo tecnologias como:
 
-Typescript
+# Conteudo 
+1. Typescript
 
-Estilização com Styled Components
+2. Estilização com Styled Components
 
-Estilização com SASS
+3. Estilização com SASS
 
-React Code Splitting
+4. React Code Splitting
 
-API Pública do Github
+5. API Pública do Github
 
-Introdução aos Testes Automatizados
+6. Introdução aos Testes Automatizados
 
-Prismic API (Headless CMS)
+7. Prismic API (Headless CMS)
 
-Deploy no Netlify
+8. Deploy no Netlify
 
-Deploy na Vercel
+9. Deploy na Vercel
